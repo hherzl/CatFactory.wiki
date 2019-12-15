@@ -1,3 +1,3 @@
-# CatFactory
+# CatFactory Wiki
 
-Welcome to the CatFactory wiki!
+Welcome to the CatFactory Wiki!

@@ -10,7 +10,7 @@ These are the available packages for **CatFactory**:
     CatFactory.Dapper
     CatFactory.TypeScript
 
-### CatFactory.SqlServer
+## CatFactory.SqlServer
 
 This packages contains logic to import existing databases from SQL Server instances.
 
@@ -25,7 +25,7 @@ This packages contains logic to import existing databases from SQL Server instan
 |Extended Properties|Yes|
 |Data Types|Yes|
 
-### CatFactory.PostgreSql
+## CatFactory.PostgreSql
 
 This packages contains logic to import existing databases from Postgre SQL instances.
 
@@ -39,7 +39,7 @@ This packages contains logic to import existing databases from Postgre SQL insta
 |Sequences|Yes|
 |Data Types|Yes|
 
-### CatFactory.NetCore
+## CatFactory.NetCore
 
 This package contains code builders and definitions for .NET Core (C#).
 
@@ -57,7 +57,7 @@ This package contains code builders and definitions for .NET Core (C#).
 |Class|Methods|Yes|
 |Enum|Options|Yes|
 
-### CatFactory.EntityFrameworkCore
+## CatFactory.EntityFrameworkCore
 
 This package provides scaffolding for Entity Framework Core.
 
@@ -76,7 +76,7 @@ This package provides scaffolding for Entity Framework Core.
 |Method for table function invocation|Yes|
 |Method for stored procedure invocation|Not yet|
 
-#### Entity Framework Core 2 Feature Chart
+### Entity Framework Core 2 Feature Chart
 
 |Category|Feature|Supported|
 |--------|-------|---------|
@@ -90,7 +90,7 @@ This package provides scaffolding for Entity Framework Core.
 
 [`New features in EF Core 2.0`](https://docs.microsoft.com/en-us/ef/core/what-is-new/ef-core-2.0)
 
-### CatFactory.AspNetCore
+## CatFactory.AspNetCore
 
 This package provides scaffolding for Asp .NET Core.
 
@@ -104,7 +104,7 @@ This package provides scaffolding for Asp .NET Core.
 |Unit Tests|Not yet|
 |Integration Tests|Not yet|
 
-### CatFactory.Dapper
+## CatFactory.Dapper
 
 This package provides scaffolding for Dapper.
 
@@ -117,7 +117,7 @@ This package provides scaffolding for Dapper.
 |Stored Procedures|Yes|
 |Sequences|Not yet|
 
-### CatFactory.TypeScript
+## CatFactory.TypeScript
 
 This package provides scaffolding for Type Script.
 

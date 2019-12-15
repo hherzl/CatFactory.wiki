@@ -1,4 +1,4 @@
-## Concepts behind CatFactory
+# Concepts behind CatFactory
 
     Database Type Map
     Project Selection
@@ -6,7 +6,7 @@
     Database Object Model
     Import Bag
 
-### Database Type Map
+## Database Type Map
 
 One of things I don't like to get equivalent between SQL data type for CLR is use magic strings, after of review the more "fancy" way to resolve a type equivalence is to have a class that allows to know the equivalence between SQL data type and CLR type.
 
@@ -76,7 +76,7 @@ SQL Server allows to define data types, suppose the database instance has a data
 
 Import method retrieve user data types, so in DatabaseTypeMaps collection we can search the parent data type for Flag:
 
-### Project Selection
+## Project Selection
 
 A project selection is a limit to apply settings for objects that match with pattern.
 
@@ -106,7 +106,7 @@ project.GlobalSelection(settings =>
 project.Select("Sales.OrderHeader", settings => settings.EntitiesWithDataContracts = true);
 ```
 
-### Event Handlers to Scaffold
+## Event Handlers to Scaffold
 
 In order to provide a more flexible way to scaffold, there are two delegates in CatFactory, one to perform an action before of scaffolding and another one to handle and action after of scaffolding.
 
@@ -124,7 +124,7 @@ project.ScaffoldedDefinition += (source, args) =>
 };
 ```
 
-### Database Object Model
+## Database Object Model
 
 The most databases now have a database object model, this model provides a simple way to know the structure for database and objects.
 
@@ -134,7 +134,7 @@ Also there are stored procedures and functions like *sp_help* and *dm_exec_descr
 
 In **CatFactory**, this model is available through extension methods for *DbConnection* class:
 
-#### Tables
+### Tables
 
 ```csharp
 using (var connection = new SqlConnection("server=(local);database=OnlineStore;integrated security=yes;"))
@@ -146,7 +146,7 @@ using (var connection = new SqlConnection("server=(local);database=OnlineStore;i
 }
 ```
 
-#### Views
+### Views
 
 ```csharp
 using (var connection = new SqlConnection("server=(local);database=OnlineStore;integrated security=yes;"))
@@ -158,7 +158,7 @@ using (var connection = new SqlConnection("server=(local);database=OnlineStore;i
 }
 ```
 
-#### Columns
+### Columns
 
 ```csharp
 using (var connection = new SqlConnection("server=(local);database=OnlineStore;integrated security=yes;"))
@@ -179,7 +179,7 @@ These methods are available for *SQL Server Document Object Model*:
     GetSysColumns
     GetSysSequencesAsync
 
-### Import Bag
+## Import Bag
 
 Based on **ViewBag** concept from *ASP MVC*, this concept allows to add specific data for different databases providers.
 
